@@ -1,0 +1,99 @@
+{
+  "name": "my-roblox-game",
+  "tree": {
+    "$className": "DataModel",
+
+    "ReplicatedStorage": {
+      "$ignoreUnknownInstances": true,
+      "Shared": {
+        "$path": "src/shared"
+      }
+    },
+
+    "ServerScriptService": {
+      "Server": {
+        "$path": "src/server"
+      }
+    },
+
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "Client": {
+          "$path": "src/client"
+        }
+      }
+    },
+
+    "Workspace": {
+      "$ignoreUnknownInstances": true,
+      "$properties": {
+        "FilteringEnabled": true
+      },
+      "StartPlatform": {
+        "$className": "Part",
+        "$properties": {
+          "Anchored": true,
+          "Locked": false,
+          "Material": "SmoothPlastic",
+          "Color": [
+            0.30,
+            0.72,
+            0.34
+          ],
+          "Position": [
+            0,
+            -2,
+            6
+          ],
+          "Size": [
+            48,
+            4,
+            44
+          ]
+        }
+      },
+      "SpawnLocation": {
+        "$className": "SpawnLocation",
+        "$properties": {
+          "Anchored": true,
+          "Neutral": true,
+          "Color": [
+            0.22,
+            0.65,
+            0.98
+          ],
+          "Position": [
+            0,
+            0.5,
+            14
+          ],
+          "Size": [
+            8,
+            1,
+            8
+          ]
+        }
+      }
+    },
+    "Lighting": {
+      "$ignoreUnknownInstances": true,
+      "$properties": {
+        "Ambient": [
+          0.35,
+          0.38,
+          0.45
+        ],
+        "Brightness": 2.5,
+        "ClockTime": 14,
+        "GlobalShadows": true,
+        "Outlines": false,
+        "Technology": "Voxel"
+      }
+    },
+    "SoundService": {
+      "$properties": {
+        "RespectFilteringEnabled": true
+      }
+    }
+  }
+}
